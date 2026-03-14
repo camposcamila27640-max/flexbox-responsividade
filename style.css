@@ -19,9 +19,14 @@ body {
 }
 
 .card {
-    background-color: white;
+    background-color: #fff;
     border-radius: 5px;
+    margin-bottom: 20px;
     padding: 10px;
+}
+
+.card:last-child {
+    margin-bottom: 0;
 }
 
 .card > img {
@@ -33,23 +38,21 @@ body {
     font-weight: bold;
 }
 
-.card .prdoductPrice{
-    color: #2C8;
+.card .productPrice {
+    color: #2C6B9E;
     font-size: 20px;
     font-weight: bold;
     margin-bottom: 20px;
 }
 
-    .card button {
-         backdrop-color:#DB8F51;
-         padding: 5px;
-         font-size: 20px;
-         font-weight: bold;
-         border-radius: 5px;
-         color: #000;
-         text-align: center;
-         text-decoration: nome;
-                  
-    }
-   
-
+.button {
+    background-color: #DB8F51;
+    border-radius: 5px;
+    color: #000;
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+}
